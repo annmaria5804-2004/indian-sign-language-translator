@@ -1,4 +1,4 @@
-# 🤟 Indian Sign Language Translator
+#  Indian Sign Language Translator
 
 ### Bridging Silence — Translating Indian Sign Language into Malayalam Text & Audio
 
@@ -478,4 +478,4 @@ Vimal Jyothi Engineering College
 
 If you find this project interesting, feel free to explore the repository and its implementation.
 
-**Indian Sign Language Translator — Bridging Silence through Technology.**
+**Indian Sign Language Translator — Bridging Silence through Technology ✝️.**
